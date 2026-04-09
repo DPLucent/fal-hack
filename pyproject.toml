@@ -1,0 +1,25 @@
+[project]
+name = "fal-hack"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fal>=1.72.1",
+    "fal_demos",
+    "ultralytics",
+    "aiortc",
+    "av",
+    "opencv-python",
+]
+
+[tool.uv.workspace]
+members = ["fal-demos"]
+
+[[tool.uv.index]]
+name = "pypi"
+url = "https://pypi.org/simple"
+
+[tool.uv.sources]
+fal = { index = "pypi" }
+fal_demos = { workspace = true }
